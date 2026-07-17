@@ -1,0 +1,363 @@
+.leftContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--color-bg-secondary);
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-primary);
+}
+
+.tabBtn {
+  flex: 1;
+  padding: var(--space-3) var(--space-4);
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.tabBtn:hover {
+  color: var(--color-text-primary);
+  background: var(--color-bg-tertiary);
+}
+
+.activeTab {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  background: var(--color-bg-secondary);
+}
+
+.tabContent {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-6);
+}
+
+.header {
+  margin-bottom: var(--space-6);
+}
+
+.title {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+
+.badges {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.tagBadge {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  background: var(--color-bg-tertiary);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.markdownContent {
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--color-text-primary);
+}
+
+.markdownContent pre {
+  background: var(--color-bg-primary);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+  margin: var(--space-4) 0;
+  border: 1px solid var(--color-border);
+}
+
+.markdownContent code {
+  font-size: var(--text-sm);
+  background: var(--color-bg-primary);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.constraintsSection {
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border);
+}
+
+.subheading {
+  font-size: var(--text-md);
+  font-weight: 600;
+  margin-bottom: var(--space-4);
+}
+
+.submissionsSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.submissionList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.subRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.subMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.subTime {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+}
+
+.subStats {
+  display: flex;
+  gap: var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+/* Editor Controls */
+.editorControls {
+  display: flex;
+  align-items: center;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-bg-primary);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.langSelect {
+  max-width: 150px;
+}
+
+.editorWrapper {
+  flex: 1;
+  min-height: 300px;
+  background: #1e1e1e;
+}
+
+/* Console / Output */
+.consoleWrapper {
+  height: 320px;
+  background: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.consoleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-bg-primary);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0 var(--space-4);
+  height: 48px;
+}
+
+.consoleTabs {
+  display: flex;
+  height: 100%;
+}
+
+.consoleTabBtn {
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  padding: 0 var(--space-4);
+  font-weight: 500;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  transition: all var(--transition-fast);
+}
+
+.consoleTabBtn:hover {
+  color: var(--color-text-primary);
+}
+
+.activeConsoleTab {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.pulseDot {
+  width: 8px;
+  height: 8px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.consoleBody {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-4);
+}
+
+.testCasesContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.testCaseItem {
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.testCaseHeader {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-primary);
+  border-top-left-radius: var(--radius-md);
+  border-top-right-radius: var(--radius-md);
+}
+
+.testCaseBody {
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.testCaseIO {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.ioLabel {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  min-width: 70px;
+}
+
+.ioVal {
+  font-size: var(--text-xs);
+  background: var(--color-bg-primary);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  margin: 0;
+  flex: 1;
+}
+
+.customInputSection {
+  margin-top: var(--space-4);
+}
+
+.outputContainer {
+  height: 100%;
+}
+
+.resultDetails {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.successHeader {
+  color: var(--color-success);
+}
+
+.errorHeader {
+  color: var(--color-error);
+}
+
+.resultStats {
+  display: flex;
+  gap: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.outputBox {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+
+.boxLabel {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-2);
+}
+
+.boxContent {
+  margin: 0;
+  font-size: var(--text-xs);
+  white-space: pre-wrap;
+}
+
+.boxContentError {
+  margin: 0;
+  font-size: var(--text-xs);
+  white-space: pre-wrap;
+  color: var(--color-error);
+}
+
+.testResultList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.verdictItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+}
+
+.verdictPassed {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border: 1px solid var(--color-success-border);
+}
+
+.verdictFailed {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+  border: 1px solid var(--color-error-border);
+}
+
+.verdictRuntime {
+  font-size: var(--text-xs);
+  opacity: 0.8;
+}

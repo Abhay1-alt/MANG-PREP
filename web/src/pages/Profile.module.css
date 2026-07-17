@@ -1,0 +1,131 @@
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  margin-bottom: var(--space-8);
+  animation: fadeIn 0.5s ease-out;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-4xl);
+  font-weight: 800;
+  color: white;
+  box-shadow: var(--shadow-lg), 0 0 30px rgba(99, 102, 241, 0.2);
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.displayName {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  margin: 0;
+}
+
+.username {
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-bottom: var(--space-2);
+}
+
+.bio {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: var(--space-3);
+}
+
+.joinDate {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+}
+
+.statsGrid {
+  margin-bottom: var(--space-8);
+}
+
+.statValue {
+  font-size: var(--text-3xl);
+  font-weight: 800;
+  margin-bottom: var(--space-1);
+}
+
+.statLabel {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+}
+
+/* Feedback Section */
+.feedbackTitle {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  margin-bottom: var(--space-6);
+}
+
+.feedbackList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.feedbackItem {
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+
+.feedbackRatingRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-2);
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.feedbackScore {
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.scoreVal {
+  color: var(--color-primary-hover);
+}
+
+.feedbackCategories {
+  display: flex;
+  gap: var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.feedbackComments {
+  font-size: var(--text-sm);
+  font-style: italic;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.feedbackTime {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+}
+
+@media (max-width: 600px) {
+  .profileCard {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-4);
+  }
+}
